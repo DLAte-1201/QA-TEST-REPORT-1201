@@ -12,16 +12,6 @@ QA/SQA, AI Evaluation, 자동화 테스트 포트폴리오를 소개하기 위�
 - `README.md`: 프로젝트 설명과 배포 방법
 - `qa-test-report.md`: 품질 검증 테스트 리포트
 
-## GitHub에 업로드할 파일
-
-아래 파일을 저장소 루트에 각각 업로드하면 됩니다.
-
-- `index.html`
-- `styles.css`
-- `script.js`
-- `README.md`
-- `qa-test-report.md`
-
 ## 개인 정보
 
 현재 사이트에 반영된 기본 정보입니다.
@@ -30,22 +20,6 @@ QA/SQA, AI Evaluation, 자동화 테스트 포트폴리오를 소개하기 위�
 - 이메일: `reseorchai@gmail.com`
 - GitHub: <https://github.com/DLAte-1201>
 - LinkedIn: <https://www.linkedin.com/in/reseorchai@gmail.com>
-
-투자 관련 글은 특정 종목 추천이 아니라 학습과 리서치 기록 형태로 작성하는 것을 권장합니다.
-
-## GitHub Pages 배포 방법
-
-1. GitHub에서 새 저장소를 만듭니다.
-2. 이 폴더의 `index.html`, `styles.css`, `script.js`, `README.md`, `qa-test-report.md`를 저장소에 각각 업로드합니다.
-3. 저장소의 `Settings`로 이동합니다.
-4. 왼쪽 메뉴에서 `Pages`를 선택합니다.
-5. `Build and deployment`에서 `Source`를 `Deploy from a branch`로 선택합니다.
-6. `Branch`를 `main`, 폴더를 `/root`로 선택한 뒤 저장합니다.
-7. 잠시 후 GitHub Pages 주소가 표시됩니다.
-
-## 로컬에서 확인하기
-
-별도 빌드 과정이 필요 없습니다. `index.html` 파일을 브라우저로 열면 바로 확인할 수 있습니다.
 
 ## 접근성 기본사항
 
